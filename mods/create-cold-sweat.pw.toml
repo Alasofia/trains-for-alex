@@ -1,0 +1,13 @@
+name = "Create: Cold Sweat"
+filename = "create_cold_sweat-1.1.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Arx7g8V4/versions/4B4BwhGn/create_cold_sweat-1.1.2.jar"
+hash-format = "sha256"
+hash = "7b9260cef82a343e68c7fdbbfd8a955c1cf3bdf1f52b09989ca7971e3cce1224"
+
+[update]
+[update.modrinth]
+mod-id = "Arx7g8V4"
+version = "4B4BwhGn"

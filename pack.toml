@@ -1,0 +1,13 @@
+name = "Trains for Alex"
+author = "Alas & Constructor"
+version = "0.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "a34953aedf5225f120220cc8085185fff4fec7b3b6eed78993f9bc7686965649"
+
+[versions]
+minecraft = "1.21.1"
+neoforge = "21.1.268"

@@ -1,0 +1,13 @@
+name = "True Darkness Biomes"
+filename = "darkness-1.2.1.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/c44xmpkF/versions/bORmByU7/darkness-1.2.1.jar"
+hash-format = "sha256"
+hash = "d45f9ea7af9e416e51320053a56b3b6124d656867b330c80f7e0864c1fea7286"
+
+[update]
+[update.modrinth]
+mod-id = "c44xmpkF"
+version = "bORmByU7"

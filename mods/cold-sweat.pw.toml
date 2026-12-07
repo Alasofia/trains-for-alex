@@ -1,0 +1,13 @@
+name = "Cold Sweat"
+filename = "ColdSweat-2.4.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uXhSmPjd/versions/LTu4f6QB/ColdSweat-2.4.5.jar"
+hash-format = "sha256"
+hash = "94998dcaa29fe02ef1c610b775c0134ecece4249271773af216be6c8ff0c0f17"
+
+[update]
+[update.modrinth]
+mod-id = "uXhSmPjd"
+version = "LTu4f6QB"

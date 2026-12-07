@@ -1,0 +1,13 @@
+name = "Unlit Campfire"
+filename = "unlitcampfire-neoforge-1.21-3.1.2.5.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/yENm0xnb/versions/m1SPmtIv/unlitcampfire-neoforge-1.21-3.1.2.5.jar"
+hash-format = "sha256"
+hash = "ed6b031ae78f741374dfd16222e24cdc303ebd932e3a316cc8ea128409f84c12"
+
+[update]
+[update.modrinth]
+mod-id = "yENm0xnb"
+version = "m1SPmtIv"

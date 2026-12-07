@@ -1,0 +1,13 @@
+name = "Time Go Up, Hunger Go Down"
+filename = "tgu_hgd-1.0.6-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/MhaE3O5D/versions/wfAVLiA2/tgu_hgd-1.0.6-neoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "c69552d370f174bd5f6913f12698c6e1a6a285004e58c7ca0f6dacdcb3a926dc"
+
+[update]
+[update.modrinth]
+mod-id = "MhaE3O5D"
+version = "wfAVLiA2"

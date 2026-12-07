@@ -1,0 +1,13 @@
+name = "Kerria"
+filename = "Kerria-1.4.0+1.21.1-neoforge.jar"
+side = "client"
+
+[download]
+url = "https://cdn.modrinth.com/data/f0ruQTF7/versions/POBg9RhE/Kerria-1.4.0%2B1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "4da241c32733dbe4b5444beaf75ead6d30899260d95d3e61b1c12b7689c6f70f"
+
+[update]
+[update.modrinth]
+mod-id = "f0ruQTF7"
+version = "POBg9RhE"

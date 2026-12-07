@@ -1,0 +1,13 @@
+name = "Steve's Realistic Sleep"
+filename = "stevesrealisticsleep-1.12.1-neoforge-1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ZPywkPEo/versions/yyV1Sr0e/stevesrealisticsleep-1.12.1-neoforge-1.21.1.jar"
+hash-format = "sha256"
+hash = "5746b2e157e0fe0958f0def58b8f59f3b70abb48d9751d406f6be23c76878dc1"
+
+[update]
+[update.modrinth]
+mod-id = "ZPywkPEo"
+version = "yyV1Sr0e"

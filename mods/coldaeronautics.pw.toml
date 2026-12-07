@@ -1,0 +1,13 @@
+name = "Cold Sweat and Aeronautics"
+filename = "coldsweat_aeronautics_compat-0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/cLzb3PGg/versions/4nX8nGdu/coldsweat_aeronautics_compat-0.1.0.jar"
+hash-format = "sha256"
+hash = "6f9bedc3836ad2d3276aff0d06776452863da794eb4389b2ca9c5026df0d2703"
+
+[update]
+[update.modrinth]
+mod-id = "cLzb3PGg"
+version = "4nX8nGdu"

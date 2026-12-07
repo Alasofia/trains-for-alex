@@ -1,0 +1,13 @@
+name = "Dynamic Trees - Quark"
+filename = "dtquark-2.6.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/9paueCZy/versions/rn17sHPV/dtquark-2.6.1.jar"
+hash-format = "sha256"
+hash = "f0fdb4762ff45fbc9edb24871595ebd13c1567084e07db8396daa78eaaf53fe2"
+
+[update]
+[update.modrinth]
+mod-id = "9paueCZy"
+version = "rn17sHPV"

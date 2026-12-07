@@ -1,0 +1,13 @@
+name = "Collective"
+filename = "collective-1.21.1-8.88.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/e0M1UDsY/versions/MOZ0Ulou/collective-1.21.1-8.88.jar"
+hash-format = "sha256"
+hash = "4db27de0aca605045ba3a1229b6f7e21ac2bcbb26c70a892f305978f6ba65800"
+
+[update]
+[update.modrinth]
+mod-id = "e0M1UDsY"
+version = "MOZ0Ulou"

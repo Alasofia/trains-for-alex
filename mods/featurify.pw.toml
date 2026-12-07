@@ -1,0 +1,13 @@
+name = "Featurify - WorldGen Control"
+filename = "featurify-neoforge-2.0.17+mc1.21.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BXeGCdww/versions/NaJhZ1PQ/featurify-neoforge-2.0.17%2Bmc1.21.1.jar"
+hash-format = "sha256"
+hash = "cc9d1537db0d6d158d8ca56a250d338b55f0708bae3e880bad22f5d7508b1b3c"
+
+[update]
+[update.modrinth]
+mod-id = "BXeGCdww"
+version = "NaJhZ1PQ"

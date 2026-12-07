@@ -1,0 +1,13 @@
+name = "Async Logger"
+filename = "asynclogger-2.2.3+1.21.1-neoforge.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/zvNzKfGF/versions/z6QoWGKq/asynclogger-2.2.3%2B1.21.1-neoforge.jar"
+hash-format = "sha256"
+hash = "66904d62fd6831a5b41e079556acfbf696346d362d8bb55da83d6d10ba85f0a2"
+
+[update]
+[update.modrinth]
+mod-id = "zvNzKfGF"
+version = "z6QoWGKq"
