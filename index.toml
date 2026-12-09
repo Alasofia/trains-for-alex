@@ -267,6 +267,11 @@ hash = "b920e81e123aa0f8f74c3c8b6d61903078ea136a7efc7108cc21e3380a898d94"
 metafile = true
 
 [[files]]
+file = "mods/paxi.pw.toml"
+hash = "215d597764d5c5db89e700fc3495b72dc0a7f09c975de19dc8c580bde3469a5e"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "4e9e94d7bb0f3ddc2da21ff2c2daf7ff3d2a65ff3a26cfe0f78258854da062a5"
 metafile = true
@@ -364,6 +369,11 @@ metafile = true
 [[files]]
 file = "mods/yacl.pw.toml"
 hash = "b7aeed923fff2aecbde3e13940f7a55e82dae6ad3612e3b6e4a307ba4f6aa880"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "dde31f05114c72cb2f58e522417487730b872e456f77fdd02c032c9235791f6c"
 metafile = true
 
 [[files]]
